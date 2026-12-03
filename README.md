@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=ANGGA+APRILIAN;Roblox+Developer;Lua+%2F+JS+%2F+C%23+%2F+C%2B%2B" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Angga%20Aprilian&fontSize=50&fontColor=ffffff&animation=fadeIn" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Roblox+Developer;Lua+%2F+JS+%2F+C%23+%2F+C%2B%2B" alt="Typing SVG" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=CatCreams&color=58a6ff&style=flat-square&label=Profile+Views)
 
@@ -40,7 +42,18 @@
 ---
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CatCreams/CatCreams/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CatCreams/CatCreams/output/github-snake.svg">
+    <img alt="snake" src="https://raw.githubusercontent.com/CatCreams/CatCreams/output/github-snake.svg">
+  </picture>
+</div>
 
+---
+
+<div align="center">
+
+<!-- GitHub Stats & Top Languages: ganti URL di bawah dengan domain Vercel pribadi kamu setelah self-deploy -->
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CatCreams&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CatCreams&layout=compact&theme=tokyonight&hide_border=true)
