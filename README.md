@@ -10,13 +10,14 @@
 
 ## About
 
-| | |
-|---|---|
-| **role** | Roblox Developer |
-| **location** | Jawa Tengah, Indonesia |
-| **focus** | Game systems, live integrations, tooling |
-| **github** | [@CatCreams](https://github.com/CatCreams) |
-| **youtube** | [@CatCreamGT](https://www.youtube.com/@CatCreamGT) |
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/-CatCreams-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CatCreams) &nbsp;
+[![YouTube](https://img.shields.io/badge/-CatCreamGT-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@CatCreamGT) &nbsp;
+![Role](https://img.shields.io/badge/-Roblox%20Developer-58A6FF?style=flat-square&logo=roblox&logoColor=white) &nbsp;
+![Location](https://img.shields.io/badge/-Jawa%20Tengah%2C%20Indonesia-58A6FF?style=flat-square&logo=googlemaps&logoColor=white)
+
+</div>
 
 ---
 
